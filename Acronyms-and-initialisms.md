@@ -1,0 +1,4 @@
+- **JS**: JavasScript
+- **MVP**: Minimum Viable Product
+- **ES5**: ECMAScript 5 and 5.1 edition
+- **ES6**: ECMAScript 6 or 2015 or Harmony
