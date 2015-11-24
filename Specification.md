@@ -1,0 +1,1 @@
+After discussing the general needs lets focus on the wrapper requirements
