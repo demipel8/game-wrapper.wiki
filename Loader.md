@@ -15,3 +15,9 @@ loaderInterface = {
   getResource: function( name ){...},
 }
 ```
+
+##Resource
+
+Every asset the loader will process will have different properties depending on the implementation. This object specifies only the required objects for the wrappers and its implementation is and object factory that return the a correct resource object from an object data.
+
+//TODO separar las interfaces y modulos en una estructura de carpetas como la del trabajo
