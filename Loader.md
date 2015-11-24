@@ -4,7 +4,7 @@ The loader interface will have methods to load the 3 most used types of files in
 
 For the sake of controlling loading times, instead of loading one file at a time, loaders use to have a loading queue that only loads the files on it when an event is fired or the user specifies it. The interface will have a start method which will start loading the files and return a promise that will be resolved after all the elements are loaded.
 
-
+##Interface
 ```
 loaderInterface = {
   initialize : function( game ){...},
