@@ -1,12 +1,12 @@
 #Index
 - [**Abstract**](https://github.com/demipel8/game-wrapper/wiki/Abstract)
-- [**Acronyms and initialisms**](https://github.com/demipel8/crazy-volley/wiki/Acronyms-and-initialisms)
-- [**Introduction**](https://github.com/demipel8/crazy-volley/wiki/Introduction)
+- [**Acronyms and initialisms**](https://github.com/demipel8/game-wrapper/wiki/Acronyms-and-initialisms)
+- [**Introduction**](https://github.com/demipel8/game-wrapper/wiki/Introduction)
 - **State of art**
-  - [**State of art review**](https://github.com/demipel8/crazy-volley/wiki/State-of-art-review)
-    - [**HTML5**](https://github.com/demipel8/crazy-volley/wiki/HTML5)
-    - [**JavaScript**](https://github.com/demipel8/crazy-volley/wiki/JavaScript)
+  - [**State of art review**](https://github.com/demipel8/game-wrapper/wiki/State-of-art-review)
+    - [**HTML5**](https://github.com/demipel8/game-wrapper/wiki/HTML5)
+    - [**JavaScript**](https://github.com/demipel8/game-wrapper/wiki/JavaScript)
 - **Problem analysis**
-  - [**Needs of the project**](https://github.com/demipel8/crazy-volley/wiki/Project-needs)
-  - [**specification**](https://github.com/demipel8/crazy-volley/wiki/Specification)
-    - [**Loader**](https://github.com/demipel8/crazy-volley/wiki/Loader)
+  - [**Needs of the project**](https://github.com/demipel8/game-wrapper/wiki/Project-needs)
+  - [**specification**](https://github.com/demipel8/game-wrapper/wiki/Specification)
+    - [**Loader**](https://github.com/demipel8/game-wrapper/wiki/Loader)
