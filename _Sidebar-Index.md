@@ -10,4 +10,5 @@
   - [**Needs of the project**](https://github.com/demipel8/game-wrapper/wiki/Project-needs)
   - [**specification**](https://github.com/demipel8/game-wrapper/wiki/Specification)
     - [**Loader**](https://github.com/demipel8/game-wrapper/wiki/Loader)
+    - [**Resource**](https://github.com/demipel8/game-wrapper/wiki/Resource)
     - [**Loop**](https://github.com/demipel8/game-wrapper/wiki/Loop)
