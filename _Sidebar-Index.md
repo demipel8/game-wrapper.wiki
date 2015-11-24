@@ -1,5 +1,5 @@
 #Index
-- [**Abstract**](https://github.com/demipel8/crazy-volley/wiki/Abstract)
+- [**Abstract**](https://github.com/demipel8/game-wrapper/wiki/Abstract)
 - [**Acronyms and initialisms**](https://github.com/demipel8/crazy-volley/wiki/Acronyms-and-initialisms)
 - [**Introduction**](https://github.com/demipel8/crazy-volley/wiki/Introduction)
 - **State of art**
@@ -7,3 +7,6 @@
     - [**HTML5**](https://github.com/demipel8/crazy-volley/wiki/HTML5)
     - [**JavaScript**](https://github.com/demipel8/crazy-volley/wiki/JavaScript)
 - **Problem analysis**
+  - [**Needs of the project**](https://github.com/demipel8/crazy-volley/wiki/Project-needs)
+  - [**specification**](https://github.com/demipel8/crazy-volley/wiki/Specification)
+    - [**Loader**](https://github.com/demipel8/crazy-volley/wiki/Loader)
