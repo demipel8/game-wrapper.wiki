@@ -10,11 +10,11 @@ Each of the stages will contain a bucket of functions to execute, the user will 
 
 ##FPS
 
-*Frames per second* is a typical unit of control for performance of the loop. It sets how many times the loop will be executed every second, being crucial to the user expirience. With the actual technology, 60 FPS are considered the standar for pc and consoles so the library will ame to this speed, however as web games can run in environmets with lower resources, the user has to be able to change the desired FPS value.
+*Frames per second* is a typical unit of control for performance of the loop. It sets how many times the loop will be executed every second, being crucial to the user experience. With the actual technology, 60 FPS are considered the standar for pc and consoles so the library will aim to this speed, however as web games can run in environmets with lower resources, the user has to be able to change the desired FPS value.
 
 ##Start
 
-Even though the loop will run for most of the game, there are some times when it is not necesary, at loading time for an instance (always speaking of a simple aproximation, a more complex engine will have a specific loop through the loading that will show a loading splash). a Start method is needed.
+Even though the loop will run for most of the game, there are some times when it is not necessary, at loading time for an instance (always speaking of a simple approximation, a more complex engine will have a specific loop through the loading that will show a loading splash). a Start method is needed.
 
 ##Interface
 
@@ -22,10 +22,10 @@ Even though the loop will run for most of the game, there are some times when it
 loopInterface = {
   FPS : 60,
   start: function(){...},
-  process: function(){...},
-  update: function(){...},
-  render: function(){...},
-  postRender: function(){...},
+  process: function( bucket ){...},
+  update: function( bucket ){...},
+  render: function( bucket ){...},
+  postRender: function( bucket ){...},
   getFPS: function(){...},
   setFPS: function( number ){...},
   addProcess: function( func ){...},
@@ -35,11 +35,8 @@ loopInterface = {
   addRender: function( func ){...},
   removeRender: function( func ){...},
   addPostRender: function( func ){...},
-  removePostRender: function( func ){...},
-  functions: buckets
+  removePostRender: function( func ){...}
 }
 ``` 
-
-//TODO bind each bucket to its function so the user cannot acces directly the buckets object
 
  
