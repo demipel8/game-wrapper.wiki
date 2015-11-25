@@ -47,4 +47,6 @@ A game audio is more than a song. It need ambient sound, sound effects when even
 
 Short for in-betweening, the process of generating intermediate frames between two images to give the appearance that the first image evolves smoothly into the second image. It's an easy way to move objects in simple ways without the use of a physic library which can over-complicate this task.  
 
-##Sprites and Animations
+##Spritesheets and Animations
+
+A sprite, or image, is a very basic object of a game. A living object of the game often needs not just one image but a set of them to make on or more animations. Spritesheets are a good way to organize these animations, as it also help to save memory and work for the GPU. //TODO explicar spritesheet mas a fondo
