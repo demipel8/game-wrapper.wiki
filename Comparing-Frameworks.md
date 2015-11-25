@@ -128,3 +128,20 @@ if required.
 ##Comparative
 
 After presenting all these engines lets see if they used what we have defined a game must have.
+
+|                 | Assets | Loader | DOM | Canvas | webGL | Game Loop | Physics | Audio | Tween | User Input |
+|-----------------|--------|--------|-----|--------|-------|-----------|---------|-------|-------|------------|
+| Construct 2     |    yes |    yes |     |    yes |   yes |       yes |     yes |   yes |   yes |        yes |
+| Impact          |    yes |    yes |     |    yes |       |       yes |     yes |   yes |       |        yes |
+| CraftyJS        |    yes |    yes | yes |    yes |   yes |       yes |         |   yes |   yes |        yes |
+| stage.js        |    yes |    yes |     |    yes |       |       yes |         |       |   yes |        yes |
+| EaselJS         |    yes |    yes |     |    yes |       |       yes |         |   yes |   yes |        yes |
+| Kiwi.js         |    yes |    yes |     |    yes |   yes |       yes |     yes |   yes |   yes |        yes |
+| Phaser          |    yes |    yes |     |    yes |   yes |       yes |     yes |   yes |   yes |        yes |
+| Pandajs         |    yes |    yes |     |    yes |   yes |       yes |     yes |   yes |   yes |        yes |
+| Babylon         |    yes |    yes |     |        |   yes |       yes |     yes |   yes |       |        yes |
+| Cocos 2Djs      |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
+| Haxe            |    yes |    yes |     |    yes |   yes |       yes |     yes |   yes |   yes |        yes |
+| Atomic          |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
+| Unity 3D        |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
+| Unreal Engine 4 |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
