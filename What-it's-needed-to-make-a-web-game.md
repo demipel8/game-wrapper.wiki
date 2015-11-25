@@ -27,3 +27,24 @@ HTML5 Canvas is an immediate mode bitmaped area of the screen that can be manipu
 
 WebGL (Web Graphics Library) is a JavaScript API for rendering interactive 3D computer graphics and 2D graphics within any compatible web browser without the use of plugins. Based on OpenGL ES 2.0 standard it runs in the majority of desktop and mobile.
 
+##Update
+
+If a game stays the same all the time, it's not a videogame, maybe even not a game. The game has to advance and change. This task is delegated to a **Game Loop**, which iterates all the time through certain aspect of the game like processing user input, updating object states and redrawing the screen. A game loop also helps to decouple I/O of the game from it's own advancement, making able to continue game execution while waiting for user input.   
+
+##User Input
+
+A game is intended to be interactive, the user must be able to communicate and manipulate the game. In a day with so many type of devices user input has to be supported in multiple ways: keyboard, mouse, touch and controller.
+
+##Physics
+
+Lots of games try to imitate reality in a more or less realistic way. Physics libraries help to simulate forces on the objects of a game. This is a must in any ambitious game engine.
+
+##Audio
+
+A game audio is more than a song. It need ambient sound, sound effects when events happen. Some games change the music depending on the situation of the player or even use sound to indicate the user of things that are about to take place. That's why an **audio manager** is recommended.
+
+##Tweening
+
+Short for in-betweening, the process of generating intermediate frames between two images to give the appearance that the first image evolves smoothly into the second image. It's an easy way to move objects in simple ways without the use of a physic library which can over-complicate this task.  
+
+##Sprites and Animations
