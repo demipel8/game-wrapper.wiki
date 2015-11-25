@@ -28,22 +28,13 @@ After realizing the long process that took to release a new version of ECMAScrip
 
 For a long time javascript was treated as second class language for two main reasons:
 
-1. Slow: The main idea was that JS taked 10 times to run a program than the same
-program written in C. Even though javascript is a complied language, it is compiled
-by the engine before execution trying to find possible batter optimization, but it was
-complicated with characteristics such as the non typed nature of it’s variables and the
-automatic memory management through the garbage collector. ASM.js proposal works
-on this areas, restraining javascript to a subset of the language that allows the engine for
-the best optimization possible.
+1. Slow: The main idea was that JS taked 10 times to run a program than the same program written in C. Even though javascript is a complied language, it is compiled by the engine before execution trying to find possible batter optimization, but it was complicated with characteristics such as the non typed nature of it’s variables and the automatic memory management through the garbage collector. ASM.js proposal works on this areas, restraining javascript to a subset of the language that allows the engine for the best optimization possible.
 
-2. Single threaded: Javascript runs in only one single thread. The event driven lan-
-guage delivers incredible speed when it comes to I/O operations but spreding the event
-loop to different threads, for CPU demanding tasks, and mantaining coherence the whole
-time introduces more complexity. Some advances have been made in this area with the
+2. Single threaded: JavaScript runs in only one single thread. The event driven language delivers incredible speed when it comes to I/O operations but spreading the event loop to different threads, for CPU demanding tasks, and maintaining coherence the whole time introduces more complexity. Some advances have been made in this area with the introduction of web workers. 
 
-introduction of web workers.
+A web worker runs independently of other scripts, in another thread. This way it wont affect the performance of the page. User interaction in the main thread can run uninterrupted, while the web worker runs in the background.
 
-###Javascript engines
+###JavaScript engines
 
 When a game is being developed in an environment such as javascript, it is impossible
 not to feel that some things escape your control. Even though you’ll be able to launch
@@ -57,18 +48,19 @@ So we’ll look at some points of interest:
 
 ####Renderer
 
-WebGl is the new boy in town for web rendering an it offer the developers to send to
+WebGL is the new boy in town for web rendering an it offers the developers to send to
 the GPU repetitive work saving our CPU a lot of time, and has broaden the use of 3D
 graphics for the web. In a desktop environment it would be my favorite choice without a
 doubt.
 
 But, mobile is a totally different world. IOS has a very optimized canvas component
-ans has been know to give problems with WebGl. As for android, forget about it. All
-pre-Lollipop Android versions will give problems with WebGl. So canvas comes as the
+ans has been know to give problems with WebGL. As for android, forget about it. All
+pre-Lollipop Android versions will give problems with WebGL. So canvas comes as the
 reasonable option for this type of environment.
-Also lets mention that Microsoft didn’t supported WebGl until IE11, which can be a huge
+Also lets mention that Microsoft didn’t supported WebGL until IE11, which can be a huge
 problem depending on the country you’re planning to get your main audience from.
-Optimization
+
+####Optimization
 
 As Kyle Simpson says on the fifth book of his You Don’t Know JS saga, Async & Perfor-
 mance: ’Many common performance tests unfortunately obsess about irrelevant microp-
@@ -82,13 +74,21 @@ way possible, explaining with comments if needed.
 
 ##Data protection analysis
 
+####Cheating
+
 There’s a big problem for data consistency and avoiding data manipulation by evil users
 with technologies like javascript. The game runs in the client-side, the code will run on
 the users own device, so it’s sensitive to manipulation. If the game your trying to do is
 multiplayer, you’ll need to check server side if the actions one user is making are possible
-in the players context, that takes a lot of server computing, but helps to avoid cheaters.
-So balance data checking with performance considering your own resources.
-Additionally, private projects fear their code been stealed as it will be as simple as opening
+in the players context, that takes a lot of server computing, but helps to avoid cheaters. 
+
+The most common is typically a server that has an *authoritative state* of the game. That is, the server receives all players inputs and calculates what the world should look like in order to prevent players from cheating.
+
+####Privacy
+
+Private projects fear their code been stolen as it will be as simple as opening
 the browser console or scraping the game page. For this and for optimization purposes.
 Minimization and obfuscation are highly recommended, your code will weight less and be
-harder to read and modify, my advise is to always do this for production.
+harder to read and modify.
+
+Every task manager like *Gulp* or *Grunt* or a bundler like *webpack* will offer functionalities to take this measures.
