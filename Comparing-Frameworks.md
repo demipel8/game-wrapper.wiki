@@ -145,3 +145,4 @@ After presenting all these engines lets see if they used what we have defined a 
 | Atomic          |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
 | Unity 3D        |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
 | Unreal Engine 4 |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
+| Total           | **14** | **14** |**1**| **9**  |**11** |    **14** |  **11** |**13** |**13** |     **14** |
