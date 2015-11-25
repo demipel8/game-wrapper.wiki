@@ -1,1 +1,1 @@
-After discussing the general needs lets focus on the wrapper requirements
+After discussing the general needs lets focus on each specific requirement. Briefly comment it and show what the interface would look like.
