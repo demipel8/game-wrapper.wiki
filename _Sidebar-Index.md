@@ -10,7 +10,7 @@
   - [**Needs of the project**](https://github.com/demipel8/game-wrapper/wiki/Project-needs)
   - [**What it's needed to make a web game**](https://github.com/demipel8/game-wrapper/wiki/What-it's-needed-to-make-a-web-game)
   - [**Comparing Frameworks**](https://github.com/demipel8/game-wrapper/wiki/Comparing-Frameworks)
-  - [**specification**](https://github.com/demipel8/game-wrapper/wiki/Specification)
+  - [**Specification**](https://github.com/demipel8/game-wrapper/wiki/Specification)
     - [**Loader**](https://github.com/demipel8/game-wrapper/wiki/Loader)
     - [**Resource**](https://github.com/demipel8/game-wrapper/wiki/Resource)
     - [**Loop**](https://github.com/demipel8/game-wrapper/wiki/Loop)
