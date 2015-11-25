@@ -10,7 +10,8 @@ After realizing the long process that took to release a new version of ECMAScrip
 
 ##Characteristics of the language
 - **C like syntax**
-- **OOP through prototypal inheritance**
+- **OOP but not class oriented**: An object-oriented program is a collection of individual objects that perform different functions. These objects are usually related in a hierarchical manner, in which new objects and subclasses of objects inherit the properties and methods of the objects above them in the hierarchy. JavaScript does not allow class instancing as it implements Prototype-based object-oriented programming. in this approximation behaviour reuse is performed via a process of cloning existing objects that serve as prototypes.
+  
 - **No variable typing**: JavaScript has typed values, not typed variables. The following built-in types are available:
  - string
  - number
@@ -22,7 +23,8 @@ After realizing the long process that took to release a new version of ECMAScrip
 
 - **Scripting language** with JIT compilation
 - **Functional programming**: It has arrays instead of lists and objects instead of property lists. Functions are first class. It has closures. You get lambdas through anonymous functions..
-- **Asynchronous programming** (event loop).
+- **Event Driven**: A mechanism that handles executing multiple chunks of a program over time, at each moment invoking the JS engine, called the event loop. This introduces Asynchronous programming as an ordered queue of snippets of code to run, without JavaScript having a real sense of time.
+- **Dynamic binding**: object references checked at run time. This allow the same function to work over different contexts, helping the reuse of code.
 
 ##Performance
 
