@@ -129,7 +129,7 @@ if required.
 
 After presenting all these engines lets see if they used what we have defined a game must have.
 
-|                 | Assets | Loader | DOM | Canvas | webGL | Game Loop | Physics | Audio | Tween | User Input |
+|                 | Sprite | Loader | DOM | Canvas | webGL | Game Loop | Physics | Audio | Tween | User Input |
 |-----------------|--------|--------|-----|--------|-------|-----------|---------|-------|-------|------------|
 | Construct 2     |    yes |    yes |     |    yes |   yes |       yes |     yes |   yes |   yes |        yes |
 | Impact          |    yes |    yes |     |    yes |       |       yes |     yes |   yes |       |        yes |
@@ -146,3 +146,9 @@ After presenting all these engines lets see if they used what we have defined a 
 | Unity 3D        |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
 | Unreal Engine 4 |    yes |    yes |     |        |   yes |       yes |     yes |   yes |   yes |        yes |
 | Total           | **14** | **14** |**1**| **9**  |**11** |    **14** |  **11** |**13** |**13** |     **14** |
+
+##Conclusion
+
+As it can be observed most of the studied frameworks have all the characteristics we were looking for, it's normal as they were the most basic ones. To get a the fundamental, every feature that will have to be implemented for the game wraper are the ones present in 10 out of the 14 studied framework.  
+
+The selected are Sprite, Loader, webGL render, Game Loop, Physics, Audio, Tween and user Input. In the next chapter we will focus to study each on of them and try to resume a basic interface for each. Afterwards the architecture of the library will be discussed.
