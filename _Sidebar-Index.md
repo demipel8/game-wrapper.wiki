@@ -6,6 +6,7 @@
   - [**State of art review**](https://github.com/demipel8/game-wrapper/wiki/State-of-art-review)
     - [**HTML5**](https://github.com/demipel8/game-wrapper/wiki/HTML5)
     - [**JavaScript**](https://github.com/demipel8/game-wrapper/wiki/JavaScript)
+    - [**Justify**](https://github.com/demipel8/game-wrapper/wiki/Justify)
 - **Problem analysis**
   - [**Needs of the project**](https://github.com/demipel8/game-wrapper/wiki/Project-needs)
   - [**What it's needed to make a web game**](https://github.com/demipel8/game-wrapper/wiki/What-it's-needed-to-make-a-web-game)
