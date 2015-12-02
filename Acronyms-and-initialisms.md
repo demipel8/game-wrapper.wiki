@@ -3,3 +3,8 @@
 - **ES5**: ECMAScript 5 and 5.1 edition
 - **ES6**: ECMAScript 6 or 2015 or Harmony
 - **API**: Application programming interface
+- **SoC**: Separation of Concerns
+- **MBB**: Minimum Bounding Box
+- **CDN**: Content Delivery Network
+- **GW**: Game Wrapper
+- **CLI**: Command-line interface
